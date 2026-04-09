@@ -28,7 +28,7 @@ html, body, [class*="css"]{
 }
 .block-container{
     max-width:1200px !important;
-    padding-top:.6rem !important;
+    padding-top:4.2rem !important;
     padding-bottom:1rem !important;
     padding-left:1rem !important;
     padding-right:1rem !important;
